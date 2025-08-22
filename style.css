@@ -1,0 +1,46 @@
+/* Estilo geral */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e6f0ff;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #005a9c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Conteúdo principal */
+main {
+  padding: 20px;
+}
+
+/* Títulos das seções */
+main h2 {
+  color: #006400;
+  font-weight: 600;
+  font-family: 'Tahoma', sans-serif;
+}
+
+/* Lista de pontos turísticos */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Imagens da galeria */
+img {
+  border-radius: 10px;
+  margin-right: 10px;
+}
+
+/* Rodapé */
+footer {
+  background-color: #003b4f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
